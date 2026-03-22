@@ -53,6 +53,18 @@ Você precisará ter o Node.js instalado em sua máquina.
 
 ## Estrutura do Projeto
 
+```text
+consulta-cep
+├── .env
+├── server.js
+├── package.json
+└── public
+    ├── assets
+    │   ├── css/main.css
+    │   └── js/main.js
+    └── pages/index.html
+```
+
 - `server.js`: Ponto de entrada do servidor backend.
 - `public/pages/index.html`: Página principal da aplicação.
 - `public/assets/js/main.js`: Lógica de busca e interação com a API ViaCEP.
